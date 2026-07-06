@@ -208,3 +208,5 @@ This project is licensed under **The AI Scientist Source Code License** (a deriv
 
 We recommend the following attribution in your paper's Abstract or Methods section:
 > "This manuscript was autonomously generated using [The AI Scientist](https://github.com/SakanaAI/AI-Scientist)."
+
+
